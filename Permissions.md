@@ -21,6 +21,9 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team open | betterteams.open | Toggles if the team is open to everyone | Yes | 
 | team promote | betterteams.promote | Promotes the specified player up a rank in the team | Yes |
 | team demote | betterteams.promote | Demotes the specified player down a rank in the team | Yes |  
+| team bal | betterteams.balance | View your teams balance | Yes | 
+| team withdraw | betterteams.balance | Withdraw money from the teams balance | Yes |
+| team deposit | betterteams.balance | Deposit money into the teams balance | Yes |
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
