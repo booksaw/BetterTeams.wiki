@@ -8,6 +8,8 @@ For permissions view the [permissions page](https://github.com/booksaw/BetterTea
 * /team home - Teleports to the teams home location
 * /team chat [message] - If a message is included, it will send a single message to the team chat, if no message is included the player will be moved to the team chat (all further messages will go there)
 * /team info [team/player] - Provides information on the team or the team that the specified player is in.
+* /team bal - View your teams balance
+* /team deposit <amount> - Deposit money into the teams balance
 * /team help - Provides a personalised help page, which will only show the commands that the user has access to
 
 Commands that admins and owners of teams have access to:
@@ -16,6 +18,7 @@ Commands that admins and owners of teams have access to:
 * /team ban <player> - Bans a player from the team (players can only ban users a lower rank than their own)
 * /team unban <player> - Allows the specified player to join back into the team.
 * /team sethome - Sets the location of the team home (accessed by /team home)
+* /team withdraw <amount> - Withdraw money from the teams balance
 
 Commands that only the owners of teams have access to:
 * /team disband - Forces all members of the team to leave (cannot be undone)
