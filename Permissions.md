@@ -26,5 +26,6 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team deposit | betterteams.balance | Deposit money into the teams balance | Yes |
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
+| teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
