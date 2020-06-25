@@ -35,5 +35,6 @@ For permissions view the [permissions page](https://github.com/booksaw/BetterTea
 Admin commands can have the prefix [teamadmin] or [teama] both work exactly the same
 * /teama help - Displays a help page of all admin commands
 * /teama reload - Reloads all configuration files
+* /teama chatspy - Spy on messages sent to team chats
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo delete - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
