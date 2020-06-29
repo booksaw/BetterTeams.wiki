@@ -28,7 +28,6 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team title | betterteams.title.color.color | Allows the user to add color codes into their titles | No |
 | team title | betterteams.title.color.format | Allows the user to add format codes into their titles | No |
 | team title | betterteams.title.self | Allows the user to change their own title even if they are not the team owner | No |
-
 | team rank | betterteams.rank | View the rank of a team | Yes |
 | team top | betterteams.top | View the top teams | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
