@@ -8,7 +8,7 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team create | betterteams.create | Creates a new team | Yes |
 | team leave | betterteams.leave | Leave the players current team | Yes |
 | team home | betterteams.home | Teleports you to your team home | Yes | 
-| team sethome | betterteams.home | Sets your teams home | Yes | 
+| team sethome | betterteams.sethome | Sets your teams home | Yes | 
 | team chat | betterteams.chat | Gives access to the team chat | Yes | 
 | team info | betterteams.info | Gives access to view information about other teams | Yes |
 | team invite | betterteams.invite | Invites a player to the specified team | Yes |
@@ -20,12 +20,24 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team description | betterteams.description | Sets the description for the team | Yes | 
 | team open | betterteams.open | Toggles if the team is open to everyone | Yes | 
 | team promote | betterteams.promote | Promotes the specified player up a rank in the team | Yes |
-| team demote | betterteams.promote | Demotes the specified player down a rank in the team | Yes |  
+| team demote | betterteams.demote | Demotes the specified player down a rank in the team | Yes |  
 | team bal | betterteams.balance | View your teams balance | Yes | 
 | team withdraw | betterteams.balance | Withdraw money from the teams balance | Yes |
 | team deposit | betterteams.balance | Deposit money into the teams balance | Yes |
+| team title | betterteams.title | Change that players title within the team | Yes |
+| team title | betterteams.title.color.color | Allows the user to add color codes into their titles | No |
+| team title | betterteams.title.color.format | Allows the user to add format codes into their titles | No |
+| team title | betterteams.title.self | Allows the user to change their own title even if they are not the team owner | No |
+
+| team rank | betterteams.rank | View the rank of a team | Yes |
+| team top | betterteams.top | View the top teams | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
+| teama version | betterteams.admin.version | View better teams plugin version | No | 
+| teama home | betterteams.admin.home | Teleport to any teams home | No | 
+| teama title | betterteams.admin.title | Change other users titles | No | 
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
+| Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
+| Price bypass | betterteams.cost.bypass | Bypass the command cost which can be configured in team.yml | No | 
