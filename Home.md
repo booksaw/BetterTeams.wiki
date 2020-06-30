@@ -7,4 +7,6 @@ A list of links which you may find useful:
 
 ## Useful pages
 A list of the most commonly used wiki pages: 
-
+* [Commands](https://github.com/booksaw/BetterTeams/wiki/Commands) for a list of commands
+* [Permissions](https://github.com/booksaw/BetterTeams/wiki/Permissions) for a list of permissions
+* [API](https://github.com/booksaw/BetterTeams/wiki/API) for developer information when tying another plugin in with this one
