@@ -1,5 +1,6 @@
 # API 
 NOTE: This API is experimental, the code within it will not change, but there may be some problems when viewing javadocs etc. as full verification has not been carried out yet. 
+NOTE 2: If you are confused with anything in this API, as it is known to be quite new and untested, create an issue explaining what you want to do and I will give advice. 
 
 ## Adding the dependency
 In your plugin.yml add: `softDepend: [BetterTeams]`
