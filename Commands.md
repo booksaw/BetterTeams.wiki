@@ -42,7 +42,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama help - Displays a help page of all admin commands
 * /teama reload - Reloads all configuration files
 * /teama chatspy - Spy on messages sent to team chats
-* /teama title <player> <title> - Sets that players title
+* /teama title < player > <title> - Sets that players title
 * /teama home <team> - Teleport to a teams home
 * /teama version - View better teams plugin version
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
