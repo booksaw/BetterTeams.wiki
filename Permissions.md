@@ -30,13 +30,28 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team title | betterteams.title.self | Allows the user to change their own title even if they are not the team owner | No |
 | team rank | betterteams.rank | View the rank of a team | Yes |
 | team top | betterteams.top | View the top teams | Yes | 
+| team color | betterteams.color | Change the color of the team name | Yes | 
+| team ally | betterteams.ally | Add an alliance for your team | Yes | 
+| team neutral | betterteams.neutral | Remove an alliance from your team | Yes | 
+| team allychat | betterteams.allychat | Send a message that only your team allies will see | Yes |
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
 | teama version | betterteams.admin.version | View better teams plugin version | No | 
 | teama home | betterteams.admin.home | Teleport to any teams home | No | 
 | teama title | betterteams.admin.title | Change other users titles | No | 
+| teama name | betterteams.admin.name | Change the name of a team | No | 
+| teama description | betterteams.admin.description | Change the description of a team | No | 
+| teama open | betterteams.admin.open | Set if a team is open or invite only | No | 
+| teama invite | betterteams.admin.invite | Invite a player to a team | No | 
+| teama create | betterteams.admin.create | Create a team without an owner | No |
+| teama join | betterteams.admin.join | Allow a player to join a team | No | 
+| teama demote | betterteams.admin.demote | Demote a player within their team | No | 
+| teama promote | betterteams.admin.promote | Promote a player within their team | No |
+| teama setowner | betterteams.admin.setowner | Used to set a player to team owner when "singleOwner" is set to true | No | 
+| teama leave | betterteams.admin.leave | Force a player to leave a team | No | 
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
 | Price bypass | betterteams.cost.bypass | Bypass the command cost which can be configured in team.yml | No | 
+| Warmup bypass | betterteams.warmup.bypass | Bypass the warmup for teleport commands | No |
