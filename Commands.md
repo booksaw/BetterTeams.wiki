@@ -2,6 +2,8 @@
 ## /team
 For permissions view the [permissions page](https://github.com/booksaw/BetterTeams/wiki/Permissions)
 
+All /team commands can have a cost and cooldown associated with them, to edit these details, view the team.yml file within the plugin folder. 
+
 * /team join <team> - Joins the specified team
 * /team create <team> - Creates a new team with that name
 * /team leave - Leaves the current team
