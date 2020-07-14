@@ -34,6 +34,7 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team ally | betterteams.ally | Add an alliance for your team | Yes | 
 | team neutral | betterteams.neutral | Remove an alliance from your team | Yes | 
 | team allychat | betterteams.allychat | Send a message that only your team allies will see | Yes |
+| team setowner | betterteams.setowner | Set a player to be the new owner of the team | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
