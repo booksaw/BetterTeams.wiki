@@ -35,6 +35,7 @@ Commands that only the owners of teams have access to:
 * /team promote <player> - Promotes a player to the next rank
 * /team demote <player> - Demotes a player from their current rank
 * /team title <player/me> <title> - Change that players title within the team
+* /team color <color> - Change the color of the team name
 
 
 ## /teama 
