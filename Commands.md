@@ -14,6 +14,7 @@ All /team commands can have a cost and cooldown associated with them, to edit th
 * /team rank [team] - View the rank of a team
 * /team bal - View your teams balance
 * /team deposit <amount> - Deposit money into the teams balance
+* /team allychat [message] - Send a message that only team allies can see
 
 * /team 
 * /team help - Provides a personalised help page, which will only show the commands that the user has access to
@@ -36,6 +37,9 @@ Commands that only the owners of teams have access to:
 * /team demote <player> - Demotes a player from their current rank
 * /team title <player/me> <title> - Change that players title within the team
 * /team color <color> - Change the color of the team name
+* /team ally <team> - Request / accept an alliance with another team
+* /team neutral <team> - Remove an alliance with another team
+* /team setowner <player> - Set a member of the team to be the new team owner (only avaliable if "singleOwner" is enabled) 
 
 
 ## /teama 
@@ -48,5 +52,14 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama title < player > <title> - Sets that players title
 * /teama home <team> - Teleport to a teams home
 * /teama version - View better teams plugin version
+* /teama name <team> <name> - change the name of a team
+* /teama description <team> <description> - Change the description of a team
+* /teama invite <team> <player> - Send an invite for a team to that player
+* /teama join <team> <player> - force a player to join a team
+* /teama leave <player> - Force a player to leave their team
+* /teama create <team> - Create a new team without any members (other admin commands will be required to add a player to the team)
+* /teama promote <player> - Promote a player within their team
+* /teama demote <player> - Demote a player within their team
+* /teama setowner <player> - Set that player to be owner of their team (only avaliable if "singleOwner" is enabled) 
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo delete - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
