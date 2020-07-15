@@ -35,6 +35,10 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team neutral | betterteams.neutral | Remove an alliance from your team | Yes | 
 | team allychat | betterteams.allychat | Send a message that only your team allies will see | Yes |
 | team setowner | betterteams.setowner | Set a player to be the new owner of the team | Yes | 
+| team warp | betterteams.warp | Warp to the location set by team members | Yes | 
+| team setwarp | betterteams.setwarp | Create a new warp for your team to warp to | Yes |
+| team delwarp | betterteams.delwarp | Delete a warp from you team | Yes |
+| team warps | betterteams.warps | View a list of your teams warps | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
@@ -51,6 +55,9 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama promote | betterteams.admin.promote | Promote a player within their team | No |
 | teama setowner | betterteams.admin.setowner | Used to set a player to team owner when "singleOwner" is set to true | No | 
 | teama leave | betterteams.admin.leave | Force a player to leave a team | No | 
+| teama warp | betterteams.admin.warp | Warp to a location set by a team | No | 
+| teama setwarp | betterteams.admin.setwarp | Set a warp for a team | No | 
+| teama delwarp | betterteams.admin.delwarp | Delete a warp for a team | No |  
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
