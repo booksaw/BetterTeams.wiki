@@ -57,7 +57,11 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama leave | betterteams.admin.leave | Force a player to leave a team | No | 
 | teama warp | betterteams.admin.warp | Warp to a location set by a team | No | 
 | teama setwarp | betterteams.admin.setwarp | Set a warp for a team | No | 
-| teama delwarp | betterteams.admin.delwarp | Delete a warp for a team | No |  
+| teama delwarp | betterteams.admin.delwarp | Delete a warp for a team | No | 
+| teama purge | betterteams.admin.purge | Purges all team scores and resets them back to 0 |
+| teama score set | betterteams.admin.score.set | Sets the teams score to the specified amount | 
+| teama score add | betterteams.admin.score.add | Adds the specified amount to the team's score |
+| teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score |  
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
