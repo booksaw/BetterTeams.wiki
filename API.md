@@ -22,4 +22,7 @@ Once you have a team view the [Team class](https://htmlpreview.github.io/?https:
 
 [TeamPlayers:](https://htmlpreview.github.io/?https://raw.githubusercontent.com/booksaw/BetterTeams/master/javadocs/com/booksaw/betterTeams/TeamPlayer.html) are players which are in a team, In short this class is used as a wrapper to store all information about a player relating to their status with their current team (ie rank). these should only be used to get values and change their ranks, read the javadocs carefully as some methods should not be used. 
 ## Events 
-Currently, there is a basic event system with a single event. With this, when any change is made to below a players name this is used: [BelowNameChangeEvent](https://htmlpreview.github.io/?https://raw.githubusercontent.com/booksaw/BetterTeams/master/javadocs/com/booksaw/betterTeams/customEvents/BelowNameChangeListener.html). It is not recommended to currently use the plugin event system as there are plans to change this for the next BetterTeams update. 
+The plugin contains a few events which are supported within the Spigot event system, this means that you just need to register the event like any other spigot event. The events for this plugin are:
+* [BelowNameChangeEvent](https://github.com/booksaw/BetterTeams/blob/master/javadocs/com/booksaw/betterTeams/customEvents/BelowNameChangeEvent.html) - This is called whenever the team name displayed next to the player's nametag is changed. 
+* [PrePurgeEvent](https://htmlpreview.github.io/?https://github.com/booksaw/BetterTeams/blob/master/javadocs/com/booksaw/betterTeams/customEvents/PrePurgeEvent.html) - This is called before a purge happens and can be useed to carry out any processing required before one.
+
