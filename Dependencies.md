@@ -1,5 +1,16 @@
 This plugin supports many other plugins. Here is a list of other plugins BetterTeams can work with and how they work together: 
 
+## [Placeholder API](https://www.spigotmc.org/resources/placeholderapi.6245/)
+This plugin supports many placeholders which can be used through placeholder API. These are the avaliable placeholders: 
+* `%betterTeams_name%`- The team name
+* `%betterTeams_description%`- The team description
+* `%betterTeams_open%`- If the team is open or invite only
+* `%betterTeams_score%`- The score of that team 
+* `%betterTeams_money%`- The balance of that team
+* `%betterTeams_rank%`- The players rank within their team
+* `%betterTeams_color%`- The color code that the team owner has set for the team
+* `%betterTeams_teamscore_{rank}%`- The team name of the team with which is that rank within the score leaderboard
+
 ## [Vault](https://www.spigotmc.org/resources/vault.34315/)
 A team can have a balance associated with their team, this is managed with the commands 
 * /team deposit <amount>
