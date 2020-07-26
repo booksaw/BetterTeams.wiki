@@ -26,3 +26,6 @@ This plugin allows for the creation of holographic leaderboards which can either
 
 ## [zKoth](https://dev.bukkit.org/projects/holographic-displays)
 Players can win a configurable amount of score for their team when winning king of the hill events. This amount is configurable in the config.yml file under zKoth pointsPerCapture heading.
+
+## [Defensive Turrets](https://www.spigotmc.org/resources/defensiveturrets-defend-yourself-using-turrets-1-8-1-16.67188/)
+Turrets do not attack allies
