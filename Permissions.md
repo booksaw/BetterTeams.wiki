@@ -58,7 +58,7 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama warp | betterteams.admin.warp | Warp to a location set by a team | No | 
 | teama setwarp | betterteams.admin.setwarp | Set a warp for a team | No | 
 | teama delwarp | betterteams.admin.delwarp | Delete a warp for a team | No | 
-| teama purge | betterteams.admin.purge | Purges all team scores and resets them back to 0 |
+| teama purge | betterteams.admin.purge | Purges all team scores and resets them back to 0 | No | 
 | teama score set | betterteams.admin.score.set | Sets the teams score to the specified amount | No | 
 | teama score add | betterteams.admin.score.add | Adds the specified amount to the team's score | No | 
 | teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score | No | 
