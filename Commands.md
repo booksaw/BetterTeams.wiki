@@ -69,5 +69,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama delwarp <team> <warp> - Delete a warp from the specified team
 * /teama purge - Reset all team scores back to 0
 * /teama score <set/add/remove> <player/team> <score> - Edit a team/players score through commands
+* /teama disband <team> - Disbands the specified team
+* /teama color <team> <color> - Changes that teams color code to the specified version
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo delete - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
