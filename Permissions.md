@@ -39,6 +39,9 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team setwarp | betterteams.setwarp | Create a new warp for your team to warp to | Yes |
 | team delwarp | betterteams.delwarp | Delete a warp from you team | Yes |
 | team warps | betterteams.warps | View a list of your teams warps | Yes | 
+| team chest claim | betterteams.chest.claim | Claim a chest | Yes | 
+| team chest remove | betterteams.chest.remove | Remove a chest claimed by your team | Yes | 
+| team chest removeall | betterteams.chest.removeall | Removes all team chest claims | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
@@ -64,6 +67,9 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score | No | 
 | teama disband | betterteams.admin.disband | Disbands the specified team | No | 
 | teama color | betterteams.admin.color | Sets the specified teams color | No |    
+| teama chest claim | betterteams.admin.chest.claim | Claim a chest for a team | No | 
+| teama chest remove | betterteams.admin.chest.remove | Remove a claim from a chest | No | 
+| teama chest removeall | betterteams.admin.chest.removeall | Remove all chest claims from a team | No | 
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
