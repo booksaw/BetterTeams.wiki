@@ -29,7 +29,9 @@ Commands that admins and owners of teams have access to:
 * /team delhome - Delete your teams home
 * /team withdraw <amount> - Withdraw money from the teams balance
 * /team setwarp <name> [password] - Set a new warp for your team
-* /team delwarp <warp> [password] - Delete a warp from your team, the password is not required for owners
+* /team delwarp <warp> [password] - Delete a warp from your team, the password is not required for owners]
+* /team chest claim - Claim the chest you are standing on
+* /team chest remove - Remove the claim on the chest you are standing on
 
 Commands that only the owners of teams have access to:
 * /team disband - Forces all members of the team to leave (cannot be undone)
@@ -43,6 +45,7 @@ Commands that only the owners of teams have access to:
 * /team ally <team> - Request / accept an alliance with another team
 * /team neutral <team> - Remove an alliance with another team
 * /team setowner <player> - Set a member of the team to be the new team owner (only avaliable if "singleOwner" is enabled) 
+* /team chest removeall - Remove all claimed chests from this team
 
 
 ## /teama 
@@ -71,5 +74,8 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama score <set/add/remove> <player/team> <score> - Edit a team/players score through commands
 * /teama disband <team> - Disbands the specified team
 * /teama color <team> <color> - Changes that teams color code to the specified version
+* /teama chest claim <team> - Claims the chest you are standing on for that team
+* /teama chest remove - Removes the claim from the chest you are standing on 
+* /teama chets removeall <team> - Removes all chest claims from that team
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo remove - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
