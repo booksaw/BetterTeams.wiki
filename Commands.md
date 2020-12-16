@@ -76,6 +76,8 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama color <team> <color> - Changes that teams color code to the specified version
 * /teama chest claim <team> - Claims the chest you are standing on for that team
 * /teama chest remove - Removes the claim from the chest you are standing on 
-* /teama chets removeall <team> - Removes all chest claims from that team
+* /teama chest removeall <team> - Removes all chest claims from that team
+* /teama chest disableclaims - Disables chest claims until they are re-enabled or the server restarts
+* /teama chest enableclaims - Enables chest claims
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo remove - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
