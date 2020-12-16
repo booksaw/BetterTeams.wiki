@@ -70,6 +70,8 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama chest claim | betterteams.admin.chest.claim | Claim a chest for a team | No | 
 | teama chest remove | betterteams.admin.chest.remove | Remove a claim from a chest | No | 
 | teama chest removeall | betterteams.admin.chest.removeall | Remove all chest claims from a team | No | 
+| teama chest disableclaims | betterteams.admin.chest.disable | Disable chest claims | No |
+| teama chest enableclaims | betterteams.admin.chest.enable | Enable chest claims | No |
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
