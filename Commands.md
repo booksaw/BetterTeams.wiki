@@ -16,6 +16,7 @@ All /team commands can have a cost and cooldown associated with them, to edit th
 * /team deposit <amount> - Deposit money into the teams balance
 * /team allychat [message] - Send a message that only team allies can see
 * /team warp <name> [password] - Warp to a location set by your team
+* /team echest - Open your team's ender chest
 
 * /team 
 * /team help - Provides a personalised help page, which will only show the commands that the user has access to
@@ -79,5 +80,6 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama chest removeall <team> - Removes all chest claims from that team
 * /teama chest disableclaims - Disables chest claims until they are re-enabled or the server restarts
 * /teama chest enableclaims - Enables chest claims
+* /teama echest <team> - view the specified team's ender chest
 * /teama holo create - Creates a hologram at your location (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
 * /teama holo remove - Deletes the closest hologram to you (requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
