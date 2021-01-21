@@ -42,6 +42,7 @@ Here is a list of permissions, if the permission is default it means that all pl
 | team chest claim | betterteams.chest.claim | Claim a chest | Yes | 
 | team chest remove | betterteams.chest.remove | Remove a chest claimed by your team | Yes | 
 | team chest removeall | betterteams.chest.removeall | Removes all team chest claims | Yes | 
+| team echest | betterteams.echest | Opens your team's ender chest | Yes |
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
@@ -72,6 +73,7 @@ Here is a list of permissions, if the permission is default it means that all pl
 | teama chest removeall | betterteams.admin.chest.removeall | Remove all chest claims from a team | No | 
 | teama chest disableclaims | betterteams.admin.chest.disable | Disable chest claims | No |
 | teama chest enableclaims | betterteams.admin.chest.enable | Enable chest claims | No |
+| teama echest | betterteams.admin.echest | Open that team's echest | No |
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
