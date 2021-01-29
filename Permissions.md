@@ -45,6 +45,7 @@ If you are struggling to find the exact permission node you are after, try using
 | team title | betterteams.title.self | Allows the user to change their own title even if they are not the team owner | No |
 | team rank | betterteams.rank | View the rank of a team | Yes |
 | team top | betterteams.top | View the top teams | Yes | 
+| team baltop | betterteams.baltop | View the richest | Yes | 
 | team color | betterteams.color | Change the color of the team name | Yes | 
 | team ally | betterteams.ally | Add an alliance for your team | Yes | 
 | team neutral | betterteams.neutral | Remove an alliance from your team | Yes | 
