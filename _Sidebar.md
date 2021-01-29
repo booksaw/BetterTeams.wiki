@@ -2,7 +2,7 @@
 * [Home](https://github.com/booksaw/BetterTeams/wiki)
 * [Language](https://github.com/booksaw/BetterTeams/wiki/Language)
 
-### In game
+### In-game
 * [Commands](https://github.com/booksaw/BetterTeams/wiki/Commands)
 * [Permissions](https://github.com/booksaw/BetterTeams/wiki/Permissions)
 
