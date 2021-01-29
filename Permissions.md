@@ -14,6 +14,8 @@ As shown in the screenshot below, when giving the group / player the permission 
 ![LuckPerms editor](https://cdn.discordapp.com/attachments/797431152549298206/800815395611213824/unknown.png)
 
 ## List of permissions
+If you are struggling to find the exact permission node you are after, try using CTRL + F and searching for it. For example, to find /team chat search 'team chat'. For searching purposes, admin commands are demoted by 'teama' instead of 'teamadmin' 
+
 
 | Command | Permission | Description | Default? |
 | ----- | ---- | ---- | - |
