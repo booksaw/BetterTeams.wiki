@@ -1,4 +1,12 @@
 # Commands
+
+## Command Selectors
+BetterTeams supports minecraft command selectors, these include `@a` and `@p` (the other selectors are technically supported but not very useful), these can be used both in place of a player requirement and a team name (the action will be performed on the team that the player is in). This is useful when dealing with a teams score in particular
+
+## Command List
+If you are struggling to find the exact command you are after, try using CTRL + F and searching for it. For example, to find /team chat search 'team chat'. For searching purposes, admin commands are demoted by 'teama' instead of 'teamadmin'
+
+
 ## /team
 For permissions view the [permissions page](https://github.com/booksaw/BetterTeams/wiki/Permissions)
 
