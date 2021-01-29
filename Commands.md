@@ -17,6 +17,7 @@ All /team commands can have a cost and cooldown associated with them, to edit th
 * /team chat [message] - If a message is included, it will send a single message to the team chat, if no message is included the player will be moved to the team chat (all further messages will go there)
 * /team info [team/player] - Provides information on the team or the team that the specified player is in.
 * /team top - View the top teams
+* /team baltop - View the richest teams
 * /team rank [team] - View the rank of a team
 * /team bal - View your teams balance
 * /team deposit <amount> - Deposit money into the teams balance
