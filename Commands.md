@@ -81,6 +81,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama purge - Reset all team scores back to 0
 * /teama score <set/add/remove> <player/team> <score> - Edit a team/players score through commands
 * /teama disband <team> - Disbands the specified team
+* /teama setrank <team> <rank> - Sets the rank of the specified team
 * /teama color <team> <color> - Changes that teams color code to the specified version
 * /teama chest claim <team> - Claims the chest you are standing on for that team
 * /teama chest remove - Removes the claim from the chest you are standing on 
