@@ -54,7 +54,7 @@ Commands that only the owners of teams have access to:
 * /team neutral <team> - Remove an alliance with another team
 * /team setowner <player> - Set a member of the team to be the new team owner (only avaliable if "singleOwner" is enabled) 
 * /team chest removeall - Remove all claimed chests from this team
-
+* /team rankup - Advance to the next level
 
 ## /teama 
 For permissions view the [permissions page](https://github.com/booksaw/BetterTeams/wiki/Permissions)
