@@ -84,6 +84,7 @@ If you are struggling to find the exact permission node you are after, try using
 | teama score add | betterteams.admin.score.add | Adds the specified amount to the team's score | No | 
 | teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score | No | 
 | teama disband | betterteams.admin.disband | Disbands the specified team | No | 
+| teama setrank | betterteams.admin.setrank | Sets the rank of the specified team | No | 
 | teama color | betterteams.admin.color | Sets the specified teams color | No |    
 | teama chest claim | betterteams.admin.chest.claim | Claim a chest for a team | No | 
 | teama chest remove | betterteams.admin.chest.remove | Remove a claim from a chest | No | 
