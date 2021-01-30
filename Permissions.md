@@ -59,6 +59,7 @@ If you are struggling to find the exact permission node you are after, try using
 | team chest remove | betterteams.chest.remove | Remove a chest claimed by your team | Yes | 
 | team chest removeall | betterteams.chest.removeall | Removes all team chest claims | Yes | 
 | team echest | betterteams.echest | Opens your team's ender chest | Yes |
+| team rankup | betterteams.rankup | Ranks your team up to the next level | Yes |
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
 | teama chatspy | betterteams.admin.chatspy | Spy on messages sent to team chats | No |
