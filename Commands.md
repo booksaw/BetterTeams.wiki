@@ -40,6 +40,7 @@ Commands that admins and owners of teams have access to:
 * /team delwarp <warp> [password] - Delete a warp from your team, the password is not required for owners]
 * /team chest claim - Claim the chest you are standing on
 * /team chest remove - Remove the claim on the chest you are standing on
+* /team pvp - Toggle if pvp is enabled between team members
 
 Commands that only the owners of teams have access to:
 * /team disband - Forces all members of the team to leave (cannot be undone)
