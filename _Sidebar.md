@@ -6,6 +6,7 @@
 * [Commands](https://github.com/booksaw/BetterTeams/wiki/Commands)
 * [Permissions](https://github.com/booksaw/BetterTeams/wiki/Permissions)
 * [Cooldowns and Costs](https://github.com/booksaw/BetterTeams/wiki/Command-Cost-and-Cooldown)
+* [Team levels](https://github.com/booksaw/BetterTeams/wiki/Team-Levels)
 
 ### Dependencies
 * [Dependencies](https://github.com/booksaw/BetterTeams/wiki/Dependencies) 
