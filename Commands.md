@@ -56,6 +56,7 @@ Commands that only the owners of teams have access to:
 * /team setowner <player> - Set a member of the team to be the new team owner (only avaliable if "singleOwner" is enabled) 
 * /team chest removeall - Remove all claimed chests from this team
 * /team rankup - Advance to the next level
+* /team tag - Change the teams tag
 
 ## /teama 
 For permissions view the [permissions page](https://github.com/booksaw/BetterTeams/wiki/Permissions)
@@ -83,6 +84,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama score <set/add/remove> <player/team> <score> - Edit a team/players score through commands
 * /teama disband <team> - Disbands the specified team
 * /teama setrank <team> <rank> - Sets the rank of the specified team
+* /teama tag <team> <tag> - Change the tag for the specified team
 * /teama color <team> <color> - Changes that teams color code to the specified version
 * /teama chest claim <team> - Claims the chest you are standing on for that team
 * /teama chest remove - Removes the claim from the chest you are standing on 
