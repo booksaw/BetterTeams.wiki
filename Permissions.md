@@ -60,6 +60,7 @@ If you are struggling to find the exact permission node you are after, try using
 | team chest removeall | betterteams.chest.removeall | Removes all team chest claims | Yes | 
 | team echest | betterteams.echest | Opens your team's ender chest | Yes |
 | team rankup | betterteams.rankup | Ranks your team up to the next level | Yes |
+| team tag | betterteams.tag | Change the tag of your team | Yes |
 | team pvp | betterteams.pvp | Toggles if pvp is allowed between team members | Yes | 
 | teama | betterteams.admin | Allows access to admin commands | No |  
 | teama reload | betterteams.admin.reload | Reloads the config | No |
@@ -86,6 +87,7 @@ If you are struggling to find the exact permission node you are after, try using
 | teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score | No | 
 | teama disband | betterteams.admin.disband | Disbands the specified team | No | 
 | teama setrank | betterteams.admin.setrank | Sets the rank of the specified team | No | 
+| teama tag | betterteams.admin.tag | Sets the tag of the specified team | No |
 | teama color | betterteams.admin.color | Sets the specified teams color | No |    
 | teama chest claim | betterteams.admin.chest.claim | Claim a chest for a team | No | 
 | teama chest remove | betterteams.admin.chest.remove | Remove a claim from a chest | No | 
