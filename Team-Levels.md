@@ -25,6 +25,12 @@ levels:
       # 
       # Possible values: [Any positive whole number, 0, -1]
       maxChests: 2
+      # This is used to determine the maximum number of warps that a team can set 
+      # - If this is set to 0 teams will not be allowed any warps (though it is recommended you do that through permissions instead of the config option) 
+      # - If this is set to -1 there will be no limit on the number of warps
+      #
+      # Possible values: [Any positive whole number, 0, -1]
+      maxWarps: 2
    l2: 
       # Price is determined for all levels aside level 1,
       # - If this value ends with 's' it will take score from the team
@@ -32,6 +38,7 @@ levels:
       price: 100s 
       teamLimit: 20
       maxChests: 2
+      maxWarps: 2
 ```
 
 note at the start of each individual level number there is an l (This is caused by YAML formatting rules)
@@ -39,10 +46,10 @@ note at the start of each individual level number there is an l (This is caused 
 ### A visual representation 
 As the config above is hard to understand, below is a visual representation of what it is signifying
 
-| Level| Price | teamLimit | maxChests |
-| ----- | ---- | ---- | - |
-| l1 | Free | 10 | 2 |
-| l2 | 100 score | 20 | 2 |
+| Level| Price | teamLimit | maxChests | maxWarps |
+| ----- | ---- | ---- | - | - |
+| l1 | Free | 10 | 2 | 2 |
+| l2 | 100 score | 20 | 2 | 2 | 
 
 Notice how the max chests are declared for both the first level and the second level thought it has not changed. This is currently required for the plugin to work, else the maxChests will be assumed to be 0.
 
