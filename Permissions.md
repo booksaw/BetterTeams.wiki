@@ -100,3 +100,4 @@ If you are struggling to find the exact permission node you are after, try using
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
 | Price bypass | betterteams.cost.bypass | Bypass the command cost which can be configured in team.yml | No | 
 | Warmup bypass | betterteams.warmup.bypass | Bypass the warmup for teleport commands | No |
+|  | betterTeams.admin.selector | Allows usage of @a, @p | No | 
