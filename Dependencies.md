@@ -30,3 +30,6 @@ Players can win a configurable amount of score for their team when winning king 
 
 ## [Defensive Turrets](https://www.spigotmc.org/resources/defensiveturrets-defend-yourself-using-turrets-1-8-1-16.67188/)
 Turrets do not attack allies
+
+## [WorldGuard](https://dev.bukkit.org/projects/worldguard)
+There is a WorldGaurd flag called `teamPvp` which when set to allow, will let players of the same team hit each other within that region.
