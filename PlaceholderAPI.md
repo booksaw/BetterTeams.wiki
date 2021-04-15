@@ -10,7 +10,7 @@ If you need a placeholder from better teams that is not currently listed below, 
 This plugin supports many placeholders which can be used through placeholder API. These are the available placeholders: 
 * `%betterTeams_name%`- The team name
 * `%betterTeams_tag%` - The team tag, or if the team has not set one, the teams name
-* `%betterTeams_displayname% - The display name of the team
+* `%betterTeams_displayname%` - The display name of the team
 * `%betterTeams_description%`- The team description
 * `%betterTeams_open%`- If the team is open or invite-only
 * `%betterTeams_score%`- The score of that team 
