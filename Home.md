@@ -20,6 +20,7 @@ A list of links which you may find useful:
 ### Dependencies
 * [Dependencies](https://github.com/booksaw/BetterTeams/wiki/Dependencies) 
 * [PlaceholderAPI](https://github.com/booksaw/BetterTeams/wiki/PlaceholderAPI)
+* [UltimateClaims](https://github.com/booksaw/BetterTeams/wiki/UltimateClaims)
 
 ### Developers
 * [API](https://github.com/booksaw/BetterTeams/wiki/API)
