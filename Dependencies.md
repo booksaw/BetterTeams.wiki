@@ -3,6 +3,9 @@ This plugin supports many other plugins. Here is a list of other plugins BetterT
 ## [Placeholder API](https://www.spigotmc.org/resources/placeholderapi.6245/)
 This plugin supports many placeholders which can be used through placeholder API. For more information view the [placeholderAPI page of the wiki](https://github.com/booksaw/BetterTeams/wiki/PlaceholderAPI)
 
+## [UltimateClaims](https://songoda.com/marketplace/product/ultimateclaims-the-ultimate-claiming-plugin.65)
+This plugin supports altering how the claiming system of UltimateClaims works. For more information view the [UltimateClaims page of the wiki](https://github.com/booksaw/BetterTeams/wiki/UltimateClaims)
+
 ## [Vault](https://www.spigotmc.org/resources/vault.34315/)
 A team can have a balance associated with their team, this is managed with the commands 
 * /team deposit <amount>
