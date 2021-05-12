@@ -19,7 +19,7 @@ This plugin allows for the creation of holographic leaderboards which can either
 * /teama holo create <score/money> - Create a holographic leaderboard of that type where you are standing
 * /teama holo remove - Remove the closest BetterTeams managed hologram to you
 
-## [zKoth](https://dev.bukkit.org/projects/holographic-displays)
+## [zKoth](https://www.spigotmc.org/resources/zkoth-king-of-the-hill.76749/)
 Players can win a configurable amount of score for their team when winning king of the hill events. This amount is configurable in the config.yml file under zKoth pointsPerCapture heading.
 
 ## [Defensive Turrets](https://www.spigotmc.org/resources/defensiveturrets-defend-yourself-using-turrets-1-8-1-16.67188/)
