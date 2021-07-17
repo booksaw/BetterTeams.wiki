@@ -7,6 +7,7 @@ The letters in the 'apostrophes' is the value put in the config to select that l
 * English 'en'
 * Polish 'pl'
 * Traditional Chinese 'zh_tw'
+* Catlan 'ca'
 
 ## Adding support
 BetterTeams is always looking to expand its supported languages, if you have translated better teams messages into another language and would be interested in sharing them with the world, please (create an issue)[https://github.com/booksaw/BetterTeams/issues/new/choose] about it. Any support to any language is greatly appreciated
