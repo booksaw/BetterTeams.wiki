@@ -23,7 +23,7 @@ Instead of providing information about the team of the player, these placeholder
 * `%betterTeams_position_name_{rank}%`- The team name of the team with which is that rank within the score leaderboard
 * `%betterTeams_position_tag_{rank}%` - The tag of the team which is at that rank within the score leaderboard
 * `%betterTeams_position_description_{rank}%` - The description of the team which is at that rank within the score leaderboard
-* `%betterTeams_position_displayname_{rank}%` - The display name of the team which is at that rank within the score leaderboard3
+* `%betterTeams_position_displayname_{rank}%` - The display name of the team which is at that rank within the score leaderboard
 * `%betterTeams_position_open_{rank}%` - The open status of the team which is at that rank within the score leaderboard
 * `%betterTeams_position_balance_{rank}%` - The balance of the team which is at that rank within the score leaderboard
 * `%betterTeams_position_score_{rank}%` - The score of the team which is at that rank within the score leaderboard
