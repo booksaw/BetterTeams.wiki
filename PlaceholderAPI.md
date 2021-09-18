@@ -17,5 +17,14 @@ This plugin supports many placeholders which can be used through placeholder API
 * `%betterTeams_money%`- The balance of that team
 * `%betterTeams_rank%`- The players rank within their team
 * `%betterTeams_color%`- The color code that the team owner has set for the team
-* `%betterTeams_teamscore_{rank}%`- The team name of the team with which is that rank within the score leaderboard
-* `%betterTeams_teamscoreno_{rank}%` - The score of the team which is at that rank within the score leaderboard
+
+# Relational team information
+Instead of providing information about the team of the player, these placeholders provide information about the team at {rank} on the team score leaderboard.
+* `%betterTeams_position_name_{rank}%`- The team name of the team with which is that rank within the score leaderboard
+* `%betterTeams_position_tag_{rank}%` - The tag of the team which is at that rank within the score leaderboard
+* `%betterTeams_position_description_{rank}%` - The description of the team which is at that rank within the score leaderboard
+* `%betterTeams_position_displayname_{rank}%` - The display name of the team which is at that rank within the score leaderboard3
+* `%betterTeams_position_open_{rank}%` - The open status of the team which is at that rank within the score leaderboard
+* `%betterTeams_position_balance_{rank}%` - The balance of the team which is at that rank within the score leaderboard
+* `%betterTeams_position_score_{rank}%` - The score of the team which is at that rank within the score leaderboard
+* `%betterTeams_position_color_{rank}%` - The color of the team which is at that rank within the score leaderboard
