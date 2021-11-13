@@ -95,6 +95,7 @@ If you are struggling to find the exact permission node you are after, try using
 | teama chest disableclaims | betterteams.admin.chest.disable | Disable chest claims | No |
 | teama chest enableclaims | betterteams.admin.chest.enable | Enable chest claims | No |
 | teama echest | betterteams.admin.echest | Open that team's echest | No |
+| teama teleport | betterteams.admin.teleport | Teleport the team | No |
 | teama holo create | betterteams.admin.holo | Creates a hologram at your location (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | teama holo delete | betterteams.admin.holo | Deletes the closest better teams hologram to you  (Requires [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)) | No |  
 | Command cooldown | betterteams.cooldown.bypass | Bypass the command cooldown which can be configured in team.yml | No | 
