@@ -17,6 +17,7 @@ This plugin supports many placeholders which can be used through placeholder API
 * `%betterTeams_money%`- The balance of that team
 * `%betterTeams_rank%`- The players rank within their team
 * `%betterTeams_color%`- The color code that the team owner has set for the team
+* `%betterTeams_inTeam% - If the player is in a team or not. (default true/false, but this can be changed in the placeholder section of messages.yml)
 
 
 #### Relational team information
