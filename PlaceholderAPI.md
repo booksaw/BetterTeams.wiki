@@ -18,7 +18,7 @@ This plugin supports many placeholders which can be used through placeholder API
 * `%betterTeams_rank%`- The players rank within their team
 * `%betterTeams_color%`- The color code that the team owner has set for the team
 * `%betterTeams_inTeam%` - If the player is in a team or not. (default true/false, but this can be changed in the placeholder section of messages.yml)
-
+* `%betterTeams_title% - The title that player has within their team
 
 #### Relational team information
 Instead of providing information about the team of the player, these placeholders provide information about the team at {rank} on the team score leaderboard.
