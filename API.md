@@ -33,9 +33,6 @@ As teams are the fundamental system which this plugin is based off. Most of the 
 * With the team UUID: `Team.getTeam(UUID teamUUID)` This is the recommended method when storing a reference to a team, this is because it will remain constant for the entire existence of a team.  
 Once you have a team view the [Team class](https://songoda.com/marketplace/product/ultimateclaims-the-ultimate-claiming-plugin.65) to see what methods are available. 
 
-[TeamPlayers:](https://github.com/booksaw/BetterTeams/blob/master/src/com/booksaw/betterTeams/TeamPlayer.java) are players which are in a team, In short this class is used as a wrapper to store all information about a player relating to their status with their current team (ie rank). these should only be used to get values and change their ranks, read the javadocs carefully as some methods should not be used. 
+[TeamPlayers:](https://github.com/booksaw/BetterTeams/blob/master/src/main/java/com/booksaw/betterTeams/TeamPlayer.java) are players which are in a team, In short this class is used as a wrapper to store all information about a player relating to their status with their current team (ie rank). these should only be used to get values and change their ranks, read the javadocs carefully as some methods should not be used. 
 ## Events 
-The plugin contains a few events which are supported within the Spigot event system, this means that you just need to register the event like any other spigot event. The events for this plugin are:
-* [BelowNameChangeEvent](https://github.com/booksaw/BetterTeams/blob/master/javadocs/com/booksaw/betterTeams/customEvents/BelowNameChangeEvent.html) - This is called whenever the team name displayed next to the player's nametag is changed. 
-* [PrePurgeEvent](https://htmlpreview.github.io/?https://github.com/booksaw/BetterTeams/blob/master/javadocs/com/booksaw/betterTeams/customEvents/PrePurgeEvent.html) - This is called before a purge happens and can be useed to carry out any processing required before one.
-
+The plugin contains a few events which are supported within the Spigot event system, this means that you just need to register the event like any other spigot event. [The events for this plugin are found here](https://github.com/booksaw/BetterTeams/tree/master/src/main/java/com/booksaw/betterTeams/customEvents)
