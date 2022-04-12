@@ -8,6 +8,7 @@ The letters in the 'apostrophes' is the value put in the config to select that l
 * Polish 'pl'
 * Traditional Chinese 'zh_tw'
 * Catlan 'ca'
+* Spanish 'es'
 * Mexican Spanish 'es_mx'
 * German 'de' 
 
