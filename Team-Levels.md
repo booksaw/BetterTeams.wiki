@@ -64,3 +64,17 @@ Or in money (this will be taken out of the team balance)
 price: 100m
 ```
 A level cannot have both a score and a monetary cost, it can only have one or the other.
+
+### Adding new levels
+Adding new levels is as simple as copying the template for the previous level and increasing the level number by 1. An example of level 3 is shown below: 
+
+```YAML
+   l3: 
+      # Price is determined for all levels aside level 1,
+      # - If this value ends with 's' it will take score from the team
+      # - If this value ends with 'm' it will take money from the team balance
+      price: 500s 
+      teamLimit: 25
+      maxChests: 5
+      maxWarps: 5
+```
