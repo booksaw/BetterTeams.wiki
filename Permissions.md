@@ -85,6 +85,9 @@ If you are struggling to find the exact permission node you are after, try using
 | teama score set | betterteams.admin.score.set | Sets the teams score to the specified amount | No | 
 | teama score add | betterteams.admin.score.add | Adds the specified amount to the team's score | No | 
 | teama score remove | betterteams.admin.score.remove | Removes the specified amount from the team's score | No | 
+| teama money set | betterteams.admin.money.set | Sets the teams balance to the specified amount | No | 
+| teama money add | betterteams.admin.money.add | Adds the specified amount to the team's balance  | No | 
+| teama moeny remove | betterteams.admin.money.remove | Removes the specified amount from the team's balance | No | 
 | teama disband | betterteams.admin.disband | Disbands the specified team | No | 
 | teama setrank | betterteams.admin.setrank | Sets the rank of the specified team | No | 
 | teama tag | betterteams.admin.tag | Sets the tag of the specified team | No |
