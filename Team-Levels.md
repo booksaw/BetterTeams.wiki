@@ -31,6 +31,36 @@ levels:
       #
       # Possible values: [Any positive whole number, 0, -1]
       maxWarps: 2
+      # Used to limit the balance the team can have in their team bank
+      # - If this is set to -1 there will be no limit on team balance 
+      # - If this is set to 0, teams of that level will not have a team bank (to completely disable use teampermissions.yml)
+      #
+      # Possible values [-1, 0, any positive number]
+      maxBal: -1 
+      # The maximum number of admins a team is allowed while is has this rank
+      # - If this is set to -1 there will not be a limit
+      # 
+      # Possible values [-1, any positive number]
+      maxAdmins: 5
+      # The maximum number of owners a team is allowed at this rank
+      # - If singleOwner is set to true this value will be ignored
+      # 
+      # Possible values [any positive whole number]
+      maxOwners: 2
+      
+      # This is a list of commands that are run when a team 
+      # Any player which contains %player% will be run for every player on the team
+      # Placeholders:
+      # %team% is replaced with the team name
+      # %player% is replaced with all players in the team
+      # %level% is replaced with the level that the team is becomming 
+      endCommands:
+      # - say %player% is no longer level 1
+
+      # This message is included in /team rank command to give more details about the rank
+      # this message, for example could include the perks of this team rank along with the perks of the next rank
+      rankLore:
+      - '&7The first level'
    l2: 
       # Price is determined for all levels aside level 1,
       # - If this value ends with 's' it will take score from the team
@@ -39,6 +69,11 @@ levels:
       teamLimit: 20
       maxChests: 2
       maxWarps: 2
+      maxBal: -1
+      maxAdmins: 5
+      maxOwners: 1
+      rankLore:
+      - '&7The second level'
 ```
 
 note at the start of each individual level number there is an l (This is caused by YAML formatting rules)
