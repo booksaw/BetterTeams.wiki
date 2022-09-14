@@ -82,6 +82,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * /teama delwarp <team> <warp> - Delete a warp from the specified team
 * /teama purge - Reset all team scores back to 0
 * /teama score <set/add/remove> <player/team> <score> - Edit a team/players score through commands
+* /teama money <set/add/remove> <player/team> <balance> - Edit a team/players balance through commands
 * /teama disband <team> - Disbands the specified team
 * /teama setrank <team> <rank> - Sets the rank of the specified team
 * /teama tag <team> <tag> - Change the tag for the specified team
