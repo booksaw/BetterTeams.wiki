@@ -106,3 +106,4 @@ If you are struggling to find the exact permission node you are after, try using
 | Warmup bypass | betterteams.warmup.bypass | Bypass the warmup for teleport commands | No |
 |  | betterTeams.admin.selector | Allows usage of @a, @p | No | 
 | Chest claim bypass | betterTeams.chest.bypass | Bypass all chest claims | No |
+| | betterTeams.teamName | Display the players team name in the tab menu | Yes | 
