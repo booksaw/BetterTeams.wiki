@@ -16,6 +16,7 @@ If you select a language that is not English remember they are translations done
 | es | Spanish |
 | zh_tw | Traditional Chinese | 
 | tr | Turkish | 
+| vi | Vietnamese | 
 
 
 ***
