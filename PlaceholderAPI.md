@@ -24,6 +24,7 @@ This plugin supports many placeholders which can be used through placeholder API
 
 #### Relational team information
 Instead of providing information about the team of the player, these placeholders provide information about the team at {rank} on the team score leaderboard.
+Replace {rank} with the rank that you want to display, for example "1" for the top team.
 * `%betterTeams_position_name_{rank}%`- The team name of the team with which is that rank within the score leaderboard
 * `%betterTeams_position_tag_{rank}%` - The tag of the team which is at that rank within the score leaderboard
 * `%betterTeams_position_description_{rank}%` - The description of the team which is at that rank within the score leaderboard
