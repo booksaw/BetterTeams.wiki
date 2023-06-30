@@ -6,7 +6,7 @@ Placeholders are supported in many ways, primarily by [providing placeholders](#
 Please note, there is no ecloud expansion required for these placeholders. As long as you have BetterTeams and PlaceholderAPI on your server, these will all work.
 
 ### Requesting a new placeholder
-If you need a placeholder from better teams that is not currently listed below, you can request it by [creating an issue](https://github.com/booksaw/BetterTeams/issues/new/choose)
+If you need a placeholder from better teams that is not currently listed below, you can request it by [creating a feature request](https://github.com/booksaw/BetterTeams/issues/new/choose)
 
 ### <a name="Provided"></a>Provided Placeholders
 This plugin supports many placeholders which can be used through placeholder API. These are the available placeholders: 
