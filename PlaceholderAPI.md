@@ -3,6 +3,8 @@ _Click on placeholderAPI to go to the spigot page_
 
 Placeholders are supported in many ways, primarily by [providing placeholders](#Provided). Along with the provided placeholders, all messages in messages.yml support placeholders so you can alter all messages to your heart's desire.
 
+Please note, there is no ecloud expansion required for these placeholders. As long as you have BetterTeams and PlaceholderAPI on your server, these will all work.
+
 ### Requesting a new placeholder
 If you need a placeholder from better teams that is not currently listed below, you can request it by [creating an issue](https://github.com/booksaw/BetterTeams/issues/new/choose)
 
