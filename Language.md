@@ -8,6 +8,7 @@ If you select a language that is not English remember they are translations done
 | ------------- | -------- | 
 | ca | Catlan |
 | en | English |
+| fr | French |
 | de | German | 
 | it | Italian | 
 | es_mx | Mexican Spanish |
