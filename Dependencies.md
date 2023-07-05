@@ -14,8 +14,8 @@ A team can have a balance associated with their team, this is managed with the c
 * /team baltop 
 This allows teams to have a balance associated with them. This feature also allows for better teams commands to have an associated cost which can be taken out of the team balance when they are run. 
 
-## [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
-This plugin allows for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with this integration are
+## [DecentHolograms](https://www.spigotmc.org/resources/96927/) or [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
+Either of these plugins allow for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with these integrations are
 * /teama holo create <score/money> - Create a holographic leaderboard of that type where you are standing
 * /teama holo remove - Remove the closest BetterTeams managed hologram to you
 
