@@ -10,6 +10,7 @@ If you select a language that is not English remember they are translations done
 | en | English |
 | fr | French |
 | de | German | 
+| hu | Hungarian |
 | it | Italian | 
 | es_mx | Mexican Spanish |
 | pl | Polish |
