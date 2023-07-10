@@ -9,6 +9,7 @@
 * [Team Permissions](https://github.com/booksaw/BetterTeams/wiki/Team-Permissions)
 * [Team levels](https://github.com/booksaw/BetterTeams/wiki/Team-Levels)
 * [Score](https://github.com/booksaw/BetterTeams/wiki/Score)
+* [Managing the TAB menu](https://github.com/booksaw/BetterTeams/wiki/Managing-the-TAB-Menu)
 
 ### Dependencies
 * [Dependencies](https://github.com/booksaw/BetterTeams/wiki/Dependencies) 
