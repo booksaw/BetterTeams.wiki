@@ -49,10 +49,8 @@ A few examples follow so the syntax is more clear.
 
 ### Example 1
 
-The team name to use in the tab list. This is a relational placeholder to the current player.
-%betterteams_name%
+The team name to use in the tab list. This is a relational placeholder to the current player. `%betterteams_name%`
 
 ### Example 2
 
-The score of the team with the highest score on the server.
-%betterteams_position_score_1% 
+The score of the team with the highest score on the server. `%betterteams_position_score_1%`
