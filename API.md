@@ -2,6 +2,8 @@
 
 With this project, most changes made by booksaw are pushed immediately to the master branch, if you want to view the code at the time of a specific release, check the [releases page](https://github.com/booksaw/BetterTeams/releases/)
 
+If you release a plugin that utilises the BetterTeams API, let me know for it to be added to the wiki. To contact me either [join the discord](https://discord.gg/JF9DNs3) or [open a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose).
+
 ## Setting up your workspace
 
 You can either add this plugin as a build path to your project or add it via maven: 
