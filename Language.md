@@ -7,6 +7,7 @@ If you select a language that is not English remember they are translations done
 | Language code | Language |
 | ------------- | -------- | 
 | ca | Catlan |
+| cz | Czech |
 | en | English |
 | fr | French |
 | de | German | 
