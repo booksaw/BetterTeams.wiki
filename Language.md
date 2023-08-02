@@ -12,6 +12,7 @@ If you select a language that is not English remember they are translations done
 | fr | French |
 | de | German | 
 | hu | Hungarian |
+| li | Lithuanian |
 | it | Italian | 
 | es_mx | Mexican Spanish |
 | pl | Polish |
