@@ -5,21 +5,30 @@ If you select a language that is not English remember they are translations done
 ## Supported languages
 
 | Language code | Language |
-| ------------- | -------- | 
+| ------------- | -------- |
+| ar | Arabic |
+| hy | Armenian | 
 | ca | Catlan |
 | cz | Czech |
 | en | English |
 | fr | French |
+| ka | Georgian |
 | de | German | 
+| hi | Hindi |
 | hu | Hungarian |
-| li | Lithuanian |
+| id | Indonesian |
 | it | Italian | 
+| ja | Japanese |
+| li | Lithuanian |
 | es_mx | Mexican Spanish |
 | pl | Polish |
+| pt | Portuguese |
+| ru | Russian |
 | sr | Serbian |
 | es | Spanish |
 | zh_tw | Traditional Chinese | 
 | tr | Turkish | 
+| uk | Ukrainian |
 | vi | Vietnamese | 
 
 
