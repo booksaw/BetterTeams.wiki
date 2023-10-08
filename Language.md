@@ -10,6 +10,7 @@ If you select a language that is not English remember they are translations done
 | hy | Armenian | 
 | ca | Catlan |
 | cz | Czech |
+| nl | Dutch |
 | en | English |
 | fr | French |
 | ka | Georgian |
@@ -19,6 +20,7 @@ If you select a language that is not English remember they are translations done
 | id | Indonesian |
 | it | Italian | 
 | ja | Japanese |
+| ko | Korean | 
 | li | Lithuanian |
 | es_mx | Mexican Spanish |
 | pl | Polish |
