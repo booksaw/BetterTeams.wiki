@@ -25,6 +25,7 @@ If you select a language that is not English remember they are translations done
 | es_mx | Mexican Spanish |
 | pl | Polish |
 | pt | Portuguese |
+| ro | Romanian |
 | ru | Russian |
 | sr | Serbian |
 | es | Spanish |
