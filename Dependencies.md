@@ -1,5 +1,7 @@
 This plugin supports many other plugins. Here is a list of other plugins BetterTeams can work with and how they work together: 
 
+_If your plugin uses the BetterTeams API, [make a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose) with information including a link to your plugin and I will add it to the wiki_
+
 ## [Placeholder API](https://www.spigotmc.org/resources/placeholderapi.6245/)
 This plugin supports many placeholders which can be used through placeholder API. For more information view the [placeholderAPI page of the wiki](https://github.com/booksaw/BetterTeams/wiki/PlaceholderAPI)
 
