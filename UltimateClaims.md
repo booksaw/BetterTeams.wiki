@@ -1,6 +1,8 @@
 ## [UltimateClaims](https://songoda.com/marketplace/product/ultimateclaims-the-ultimate-claiming-plugin.65)
 _Click on UltimateClaims to go to the plugin page_
 
+Note: UltimateClaims Versions below 2.0.1 are not supported.
+
 Claims with ultimate claims are changed from per player to instead being per team. This means that only team owners can claim land for their team and that all members of the team are trusted in that claim.
 * Other players who are not in the claiming team can be trusted on an individual basis.
 
