@@ -42,6 +42,9 @@ Now you have the base structure of the placeholder, you need to decide which pla
 * `pvp` - If the team has pvp toggled on using `/team pvp`
 * `rank` - The rank the current player holds within the team (only works on `%betterteams_{type}% and %betterteams_staticplayer_{type}_{player}` placeholders)
 * `title` - The current title of the player within the team (only works on `%betterteams_{type}% and %betterteams_staticplayer_{type}_{player}` placeholders)
+* `owners` - The list of owners within the team
+* `admins` - The list of admins within the team
+* `defaultmembers` - The list of players in a team who have not been promoted into a specific role
 
 ## Example
 
