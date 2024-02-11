@@ -45,6 +45,9 @@ Now you have the base structure of the placeholder, you need to decide which pla
 * `owners` - The list of owners within the team
 * `admins` - The list of admins within the team
 * `defaultmembers` - The list of players in a team who have not been promoted into a specific role
+* `positionscore` - Current position of the team ranked by score
+* `positionbal` - Current position of the team ranked by balance
+* `positionmembers` - Current position of the team ranked by amount of members
 
 ## Example
 
