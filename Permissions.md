@@ -107,3 +107,4 @@ If you are struggling to find the exact permission node you are after, try using
 |  | betterTeams.admin.selector | Allows usage of @a, @p | No | 
 | Chest claim bypass | betterTeams.chest.bypass | Bypass all chest claims | No |
 | | betterTeams.teamName | Display the players team name in the tab menu | Yes | 
+| | betterteams.limit.<limit> | `permissionLevels` must be set to true in config.yml. When given to the owner of the team, will set the max team size to the <limit> | No | 
