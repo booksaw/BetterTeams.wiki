@@ -22,7 +22,7 @@ Either of these plugins allow for the creation of holographic leaderboards which
 * /teama holo remove - Remove the closest BetterTeams managed hologram to you
 
 ## [zKoth](https://www.spigotmc.org/resources/zkoth-king-of-the-hill.76749/)
-The latest version of zKoth no longer works with BetterTeams
+The latest version of zKoth no longer works with BetterTeams, and a fix will not be made by booksaw
 
 Players can win a configurable amount of score for their team when winning king of the hill events. This amount is configurable in the config.yml file under zKoth pointsPerCapture heading.
 
