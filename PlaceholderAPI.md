@@ -61,3 +61,16 @@ The team name to use in the tab list. This is a relational placeholder to the cu
 ### Example 2
 
 The score of the team with the highest score on the server. `%betterteams_position_score_1%`
+
+## Editing messages
+
+The messages a placeholder can all be configured in the messages.yml file (or your server's translation file) in the `placeholder` section. 
+
+The value `placeholder.noTeam` is returned when a targeted player is not in a team.
+
+These configuration options can be used to add additional formatting to the placeholder only when a player is in a team, for example if you want the team's displayname (`%betterteams_displayname%`)to be surrounded by `[]` but want no value when the player is not in a team, you can do the following configuration:
+```yaml
+placeholder:
+  noTeam: ''
+  displayname: '[{0}]'
+```
