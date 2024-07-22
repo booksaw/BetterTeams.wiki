@@ -48,6 +48,7 @@ Now you have the base structure of the placeholder, you need to decide which pla
 * `positionscore` - Current position of the team ranked by score
 * `positionbal` - Current position of the team ranked by balance
 * `positionmembers` - Current position of the team ranked by amount of members
+* `inTeam` - Returns the value of `placeholder.inTeam` if the player is in a team, if not returns the value of `placeholder.notInTeam`. Only works in the context of `%betterteams_inTeam%`
 
 ## Example
 
