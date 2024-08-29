@@ -2,6 +2,21 @@ This plugin supports many other plugins. Here is a list of other plugins BetterT
 
 _If your plugin uses the BetterTeams API, [make a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose) with information including a link to your plugin and I will add it to the wiki_
 
+## [BetterTeamsAddon](https://www.spigotmc.org/resources/betterteamsaddon.119246/)
+This plugin adds additional placeholders which integrate with betterteams.
+Examples of placeholders (check the plugin page to see the full list):
+* %betterteamsaddon_kills% - Returns the player's team's kills
+* %betterteamsaddon_deaths% - Returns the player's team's deaths
+* %betterteamsaddon_damages% - Returns the player's team's damages
+
+## [DecentHolograms](https://www.spigotmc.org/resources/96927/) or [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
+Either of these plugins allow for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with these integrations are
+* /teama holo create <score/money> - Create a holographic leaderboard of that type where you are standing
+* /teama holo remove - Remove the closest BetterTeams managed hologram to you
+
+## [Defensive Turrets](https://www.spigotmc.org/resources/defensiveturrets-defend-yourself-using-turrets-1-8-1-16.67188/)
+Turrets do not attack allies
+
 ## [Placeholder API](https://www.spigotmc.org/resources/placeholderapi.6245/)
 This plugin supports many placeholders which can be used through placeholder API. For more information view the [placeholderAPI page of the wiki](https://github.com/booksaw/BetterTeams/wiki/PlaceholderAPI)
 
@@ -16,18 +31,11 @@ A team can have a balance associated with their team, this is managed with the c
 * /team baltop 
 This allows teams to have a balance associated with them. This feature also allows for better teams commands to have an associated cost which can be taken out of the team balance when they are run. 
 
-## [DecentHolograms](https://www.spigotmc.org/resources/96927/) or [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
-Either of these plugins allow for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with these integrations are
-* /teama holo create <score/money> - Create a holographic leaderboard of that type where you are standing
-* /teama holo remove - Remove the closest BetterTeams managed hologram to you
+## [WorldGuard](https://dev.bukkit.org/projects/worldguard)
+There is a WorldGaurd flag called `teamPvp` which when set to allow, will let players of the same team hit each other within that region.
 
 ## [zKoth](https://www.spigotmc.org/resources/zkoth-king-of-the-hill.76749/)
 The latest version of zKoth no longer works with BetterTeams, and a fix will not be made by booksaw
 
 Players can win a configurable amount of score for their team when winning king of the hill events. This amount is configurable in the config.yml file under zKoth pointsPerCapture heading.
 
-## [Defensive Turrets](https://www.spigotmc.org/resources/defensiveturrets-defend-yourself-using-turrets-1-8-1-16.67188/)
-Turrets do not attack allies
-
-## [WorldGuard](https://dev.bukkit.org/projects/worldguard)
-There is a WorldGaurd flag called `teamPvp` which when set to allow, will let players of the same team hit each other within that region.
