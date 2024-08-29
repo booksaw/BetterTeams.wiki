@@ -35,7 +35,7 @@ This allows teams to have a balance associated with them. This feature also allo
 There is a WorldGaurd flag called `teamPvp` which when set to allow, will let players of the same team hit each other within that region.
 
 # Premium Plugins 
-Support for these plugins is either added by the authors of these plugins or community members, they are not tested by the lead developer so purchase at your own risk!
+**Support for these plugins is either added by the authors of these plugins or community members, they are not tested by the lead developer of BetterTeams so purchase at your own risk!**
 
 ## [AxKoth](https://www.spigotmc.org/resources/axkoth-the-all-in-one-koth-plugin.114159/)
 
