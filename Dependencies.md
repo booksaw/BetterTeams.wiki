@@ -34,6 +34,13 @@ This allows teams to have a balance associated with them. This feature also allo
 ## [WorldGuard](https://dev.bukkit.org/projects/worldguard)
 There is a WorldGaurd flag called `teamPvp` which when set to allow, will let players of the same team hit each other within that region.
 
+# Premium Plugins 
+Support for these plugins is either added by the authors of these plugins or community members, they are not tested by the lead developer so purchase at your own risk!
+
+## [AxKoth](https://www.spigotmc.org/resources/axkoth-the-all-in-one-koth-plugin.114159/)
+
+King of hill plugin with team support for BetterTeams
+
 ## [zKoth](https://www.spigotmc.org/resources/zkoth-king-of-the-hill.76749/)
 The latest version of zKoth no longer works with BetterTeams, and a fix will not be made by booksaw
 
