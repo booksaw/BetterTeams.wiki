@@ -3,11 +3,13 @@ This plugin supports many other plugins. Here is a list of other plugins BetterT
 _If your plugin uses the BetterTeams API, [make a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose) with information including a link to your plugin and I will add it to the wiki_
 
 ## [BetterTeamsAddon](https://www.spigotmc.org/resources/betterteamsaddon.119246/)
-This plugin adds additional placeholders which integrate with betterteams.
+This plugin adds additional placeholders for information such as kills and deaths, which integrate with betterteams. There are also placeholders setup so they can be used within learderboards, allowing to show the teams with the top number of kills etc.. 
 Examples of placeholders (check the plugin page to see the full list):
 * `%betterteamsaddon_kills%` - Returns the player's team's kills
 * `%betterteamsaddon_deaths%` - Returns the player's team's deaths
 * `%betterteamsaddon_damages%` - Returns the player's team's damages
+* `%betterteamsaddon_leaderboard_kills_[number]_name` - The name of the team that is in position [number] on the kills leaderboard.
+
 
 ## [DecentHolograms](https://www.spigotmc.org/resources/96927/) or [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
 Either of these plugins allow for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with these integrations are
