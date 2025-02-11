@@ -10,6 +10,12 @@ Examples of placeholders (check the plugin page to see the full list):
 * `%betterteamsaddon_damages%` - Returns the player's team's damages
 * `%betterteamsaddon_leaderboard_kills_[number]_name` - The name of the team that is in position [number] on the kills leaderboard.
 
+## [BetterTeamsGUI](https://modrinth.com/plugin/betterteamsgui)
+This plugin provides several GUIs, such as a Member List GUI, which make interacting with BetterTeams a simpler user experience. Some of the commands are as follows: 
+* `/teams` - open team GUI
+* `/teams warp` - open warp GUI
+* `/teams members` - open team members GUI
+* `/teams balance` - open balance GUI
 
 ## [DecentHolograms](https://www.spigotmc.org/resources/96927/) or [Holographic displays](https://dev.bukkit.org/projects/holographic-displays)
 Either of these plugins allow for the creation of holographic leaderboards which can either order the teams by score or by team balance. Commands associated with these integrations are
