@@ -10,6 +10,12 @@ Examples of placeholders (check the plugin page to see the full list):
 * `%betterteamsaddon_damages%` - Returns the player's team's damages
 * `%betterteamsaddon_leaderboard_kills_[number]_name` - The name of the team that is in position [number] on the kills leaderboard.
 
+## [BetterTeamsClaim](https://modrinth.com/plugin/betterteamsclaim)
+This plugin provides land claiming support for BetterTeams. The key features are:
+* Only team owners can create claims.
+* Region size calculation and claim validation.
+* Prevents overlapping claims.
+
 ## [BetterTeamsGUI](https://modrinth.com/plugin/betterteamsgui)
 This plugin provides several GUIs, such as a Member List GUI, which make interacting with BetterTeams a simpler user experience. Some of the commands are as follows: 
 * `/teams` - open team GUI
