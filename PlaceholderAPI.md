@@ -49,6 +49,8 @@ Now you have the base structure of the placeholder, you need to decide which pla
 * `positionbal` - Current position of the team ranked by balance
 * `positionmembers` - Current position of the team ranked by amount of members
 * `inTeam` - Returns the value of `placeholder.inTeam` if the player is in a team, if not returns the value of `placeholder.notInTeam`. Only works in the context of `%betterteams_inTeam%`
+* `hasHome` - Returns the value of `placeholder.hasHome` if the targeted team has a home, otherwise the value of `placeholder.noHome`
+* `teamChat` - Returns the configurable message matching if the player is in team chat, ally chat or global chat
 
 ## Example
 
