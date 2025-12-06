@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 Betterteams supports displaying the team name in the TAB menu, and next to the players name in-game.
 
 There are 2 main ways this can be done.
