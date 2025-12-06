@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
 Here is a list of permissions, if the permission is default it means that all players are given that permission by default and if you want the user to no longer have access to that feature, you need to remove the permission node.
 
 ## Permission Node Explanation
