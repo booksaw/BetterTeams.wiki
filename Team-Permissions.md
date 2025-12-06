@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
 This wiki page applies to the following files:
 * teampermissions.yml
 * chestpermissions.yml
