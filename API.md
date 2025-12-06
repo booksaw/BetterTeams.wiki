@@ -1,3 +1,6 @@
+> [!WARNING]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
 # API 
 
 With this project, most changes made by booksaw are pushed immediately to the master branch, if you want to view the code at the time of a specific release, check the [releases page](https://github.com/booksaw/BetterTeams/releases/)
