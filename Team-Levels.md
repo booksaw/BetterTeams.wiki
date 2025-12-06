@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 ## What are Levels? 
 All teams have a level associated with them, this level dictates the permissions for the team. Per level permissions include: 
 * Maximum number of players in their team 
