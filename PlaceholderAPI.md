@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 ## [Placeholder API](https://www.spigotmc.org/resources/placeholderapi.6245/)
 _Click on placeholderAPI to go to the spigot page_
 
