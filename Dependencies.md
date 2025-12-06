@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 This plugin supports many other plugins. Here is a list of other plugins BetterTeams can work with and how they work together: 
 
 _If your plugin uses the BetterTeams API, [make a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose) with information including a link to your plugin and I will add it to the wiki_
