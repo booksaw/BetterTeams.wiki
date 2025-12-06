@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 All `/team` commands can have a cost or cooldown associated with them, below is described how each works and how to configure it. 
 
 Whenever this page talks about the config file, it is referencing the [team.yml file](https://github.com/booksaw/BetterTeams/blob/master/team.yml) which will be generated in the folder `/plugins/BetterTeams/` when betterteams is first loaded. 
