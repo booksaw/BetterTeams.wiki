@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
 ## Command Selectors
 BetterTeams supports minecraft command selectors, these include `@a` and `@p` (the other selectors are technically supported but not very useful), these can be used both in place of a player requirement and a team name (the action will be performed on the team that the player is in). This is useful when dealing with a teams score in particular
 
