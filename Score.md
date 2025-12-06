@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
+
 Players are awarded score for kills (1 score for 1 kill), they lose score for dying and can be given score through plugin integrations, both direct and indirect. 
 
 ## Direct integrations
