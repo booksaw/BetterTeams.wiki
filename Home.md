@@ -1,3 +1,10 @@
+> [!CAUTION]
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+>
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+>
+> This version of the wiki is no longer maintained, please view the [new betterteams wiki](https://betterteams.booksaw.dev/)
+
 # Better teams 
 ## Useful links
 A list of links which you may find useful:
